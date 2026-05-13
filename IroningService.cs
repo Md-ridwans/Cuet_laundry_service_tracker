@@ -19,7 +19,8 @@ public class IroningService : IlaundryService
                 "jacket" => 12m,
                 "sweater" => 9m,
                 "bedsheet" => 7m,
-                _ => throw new ArgumentException($"INVALID CLOTH TYPE: {type}")
+                // _ => throw new ArgumentException($"INVALID CLOTH TYPE: {type}")
+                 _ => throw new InvalidClothTypeException($"INVALID CLOTH TYPE FOR IRONING: {type}")
             };
             total += qty * price;
         }

@@ -12,3 +12,4 @@ D:\NewProject\finalSUbmit\LaundryTracker\obj\Debug\net10.0\refint\LaundryTracker
 D:\NewProject\finalSUbmit\LaundryTracker\obj\Debug\net10.0\LaundryTracker.pdb
 D:\NewProject\finalSUbmit\LaundryTracker\obj\Debug\net10.0\LaundryTracker.genruntimeconfig.cache
 D:\NewProject\finalSUbmit\LaundryTracker\obj\Debug\net10.0\ref\LaundryTracker.dll
+D:\NewProject\finalSUbmit\LaundryTracker\obj\Debug\net10.0\LaundryTracker.sourcelink.json

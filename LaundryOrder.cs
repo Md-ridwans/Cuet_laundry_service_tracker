@@ -1,3 +1,17 @@
+public class ServiceItem
+{
+    public IlaundryService Service { get; }
+    public Dictionary<string, int> Cloths { get; }
+    public decimal TotalPrice { get; }
+
+    public ServiceItem(IlaundryService service, Dictionary<string, int> cloths)
+    {
+        Service = service;
+        Cloths = new Dictionary<string, int>(cloths);
+        TotalPrice = service.CalculatePrice(cloths);
+    }
+}
+
 public class LaundryOrder
 {
     public int OrderId { get; private set; }
@@ -63,19 +77,5 @@ public class LaundryOrder
                $"Order Date  : {OrderDate:yyyy-MM-dd HH:mm}\n" +
                $"Delivery Date: {DeliveryDate:yyyy-MM-dd}\n" +
                $"----------------------------------------";
-    }
-}
-
-public class ServiceItem
-{
-    public IlaundryService Service { get; }
-    public Dictionary<string, int> Cloths { get; }
-    public decimal TotalPrice { get; }
-
-    public ServiceItem(IlaundryService service, Dictionary<string, int> cloths)
-    {
-        Service = service;
-        Cloths = new Dictionary<string, int>(cloths);
-        TotalPrice = service.CalculatePrice(cloths);
     }
 }

@@ -23,7 +23,8 @@ public class DryCleanService : IlaundryService
                 "jacket" => 100m,
                 "sweater" => 75m,
                 "bedsheet" => 65m,
-                _ => throw new ArgumentException($"INVALID CLOTH TYPE for DryClean: {type}")
+                // _ => throw new ArgumentException($"INVALID CLOTH TYPE for DryClean: {type}")
+                 _ => throw new InvalidClothTypeException($"INVALID CLOTH TYPE for DryClean: {type}")
             };
 
             total += quantity * pricePerPiece;

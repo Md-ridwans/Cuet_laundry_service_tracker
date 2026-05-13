@@ -29,9 +29,9 @@ public class OrderManager
     foreach (var order in orders)
     {
         Console.WriteLine(order.ToShortString());
+        Console.WriteLine("--------------------------------------------------------------------------------");
     }
     
-    Console.WriteLine("--------------------------------------------------------------------------------");
 }
 
     public void FindOrderById(int orderId)
@@ -39,12 +39,11 @@ public class OrderManager
         var order = orders.FirstOrDefault(o => o.OrderId == orderId);
         if (order == null)
         {
-            Console.WriteLine($"Order with ID {orderId} not found!");
-            return;
+            throw new OrderNotFoundException($"Order with ID {orderId} not found!");
         }
 
         Console.WriteLine($"\n=== ORDER DETAILS (ID: {orderId}) ===");
-        Console.WriteLine(order);
+        Console.WriteLine(order.ToString());
     }
 
     public void UpdateOrderStatus(int orderId, OrderStatus newStatus)
@@ -52,8 +51,7 @@ public class OrderManager
         var order = orders.FirstOrDefault(o => o.OrderId == orderId);
         if (order == null)
         {
-            Console.WriteLine("Order not found!");
-            return;
+            throw new OrderNotFoundException($"Order with ID {orderId} not found!");
         }
         order.UpdateStatus(newStatus);
         Console.WriteLine($"Order #{orderId} status updated to: {newStatus}");
@@ -64,9 +62,9 @@ public class OrderManager
         var order = orders.FirstOrDefault(o => o.OrderId == orderId);
         if (order == null)
         {
-            Console.WriteLine("Order not found!");
-            return;
+            throw new OrderNotFoundException($"Order with ID {orderId} not found!");
         }
+
         order.SetDeliveryDate(deliveryDate);
         Console.WriteLine($"Delivery date updated for Order #{orderId}");
     }

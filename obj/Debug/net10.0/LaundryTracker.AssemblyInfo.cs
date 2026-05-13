@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LaundryTracker")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+208e92740a705c3d1162c64fdc46b14bd300506c")]
 [assembly: System.Reflection.AssemblyProductAttribute("LaundryTracker")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LaundryTracker")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
