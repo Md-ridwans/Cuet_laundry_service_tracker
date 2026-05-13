@@ -1,0 +1,14 @@
+D:\NewProject\finalSUbmit\LaundryTracker\bin\Debug\net10.0\LaundryTracker.exe
+D:\NewProject\finalSUbmit\LaundryTracker\bin\Debug\net10.0\LaundryTracker.deps.json
+D:\NewProject\finalSUbmit\LaundryTracker\bin\Debug\net10.0\LaundryTracker.runtimeconfig.json
+D:\NewProject\finalSUbmit\LaundryTracker\bin\Debug\net10.0\LaundryTracker.dll
+D:\NewProject\finalSUbmit\LaundryTracker\bin\Debug\net10.0\LaundryTracker.pdb
+D:\NewProject\finalSUbmit\LaundryTracker\obj\Debug\net10.0\LaundryTracker.GeneratedMSBuildEditorConfig.editorconfig
+D:\NewProject\finalSUbmit\LaundryTracker\obj\Debug\net10.0\LaundryTracker.AssemblyInfoInputs.cache
+D:\NewProject\finalSUbmit\LaundryTracker\obj\Debug\net10.0\LaundryTracker.AssemblyInfo.cs
+D:\NewProject\finalSUbmit\LaundryTracker\obj\Debug\net10.0\LaundryTracker.csproj.CoreCompileInputs.cache
+D:\NewProject\finalSUbmit\LaundryTracker\obj\Debug\net10.0\LaundryTracker.dll
+D:\NewProject\finalSUbmit\LaundryTracker\obj\Debug\net10.0\refint\LaundryTracker.dll
+D:\NewProject\finalSUbmit\LaundryTracker\obj\Debug\net10.0\LaundryTracker.pdb
+D:\NewProject\finalSUbmit\LaundryTracker\obj\Debug\net10.0\LaundryTracker.genruntimeconfig.cache
+D:\NewProject\finalSUbmit\LaundryTracker\obj\Debug\net10.0\ref\LaundryTracker.dll
